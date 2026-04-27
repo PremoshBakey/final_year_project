@@ -12,7 +12,7 @@ const ProtectedRoute = () => {
 
   return isAuthenticated ? (
     <AppLayout>
-      | <Outlet />
+       <Outlet />
     </AppLayout>
   ) : (
     <Navigate to="/login" replace />
